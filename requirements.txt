@@ -1,0 +1,7 @@
+torch>=2.0.0
+streamlit>=1.27.0
+plotly>=5.15.0
+streamlit-agraph==0.0.45
+numpy>=1.24.0
+pandas>=2.0.0
+networkx>=3.0
