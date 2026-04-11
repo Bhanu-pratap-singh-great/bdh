@@ -67,12 +67,17 @@ In the **Scientific Proof** dashboard, we plot the node-degree frequency of BDH 
 
 | 🕸️ Live Neural Topology | 🧠 The Network Surgeon Sandbox |
 | :---: | :---: |
-| `<img src="https://via.placeholder.com/600x320/0B1118/00FFCC?text=Insert+Topology+Graph+Screenshot+Here" width="400"/>` | `<img src="https://via.placeholder.com/600x320/0B1118/FFB347?text=Insert+Surgeon+Game+Screenshot+Here" width="400"/>` |
+|<img width="1596" height="756" alt="image" src="https://github.com/user-attachments/assets/6a2b75a6-1e9e-4318-9fdd-a599824cf81b" />
+
+ | `<img width="1581" height="910" alt="image" src="https://github.com/user-attachments/assets/5c27f6c0-fdd4-4ae4-8431-61b3897fc3ee" />
+` |
 | *Visualizing Hebbian Edge Thickening during inference.* | *Isolating monosemantic concepts from polysemantic noise.* |
 
 | 🚀 The Scaling Limit (OOM Crash) | 📊 Scientific Log-Log Proof |
 | :---: | :---: |
-| `<img src="https://via.placeholder.com/600x320/0B1118/FF4B4B?text=Insert+OOM+Crash+Screenshot+Here" width="400"/>` | `<img src="https://via.placeholder.com/600x320/0B1118/00FFCC?text=Insert+Log+Log+Chart+Screenshot+Here" width="400"/>` |
+| `![WhatsApp Image 2026-04-11 at 10 45 58 AM](https://github.com/user-attachments/assets/3833000c-9f4c-442c-a46a-c6bd18b9c89e)
+` | `<img width="785" height="437" alt="image" src="https://github.com/user-attachments/assets/055d09bf-b9d3-45f1-8359-41262a19cd65" />
+` |
 | *Transformer memory exploding vs. BDH remaining flat.* | *Proving the emergence of a biological scale-free graph.* |
 
 </div>
@@ -87,13 +92,16 @@ We built this platform to be incredibly lightweight and fast. The visualizations
 ```bash
 git clone (https://github.com/Bhanu-pratap-singh-great/bdh))
 cd bdh-neural-explorer
-. Install dependencies:
-(We recommend using a virtual environment)
+
+**2. Install dependencies:**
+We recommend using a virtual environment)
 
 Bash
 pip install -r requirements.txt
-3. Launch the visualizer:
+
+**3. Launch the visualizer:**
 
 Bash
 streamlit run app.py
+
 The application will automatically open in your default browser at http://localhost:8501.
