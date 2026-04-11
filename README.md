@@ -62,26 +62,19 @@ In the **Scientific Proof** dashboard, we plot the node-degree frequency of BDH 
 ## 📸 Interactive Demonstrations
 
 <div align="center">
-  
-*(Note: Replace these placeholder images with screenshots of your actual application before submitting)*
+
 
 | 🕸️ Live Neural Topology | 🧠 The Network Surgeon Sandbox |
 | :---: | :---: |
-|<img width="1596" height="756" alt="image" src="https://github.com/user-attachments/assets/6a2b75a6-1e9e-4318-9fdd-a599824cf81b" />
-
- | `<img width="1581" height="910" alt="image" src="https://github.com/user-attachments/assets/5c27f6c0-fdd4-4ae4-8431-61b3897fc3ee" />
-` |
+| `<img width="1591" height="752" alt="image" src="https://github.com/user-attachments/assets/fb07eca7-b818-4bf8-a734-957805109017" />` | `<img width="1581" height="910" alt="image" src="https://github.com/user-attachments/assets/9723e7ce-168a-403f-9b72-e7ba9298a167" />` |
 | *Visualizing Hebbian Edge Thickening during inference.* | *Isolating monosemantic concepts from polysemantic noise.* |
 
 | 🚀 The Scaling Limit (OOM Crash) | 📊 Scientific Log-Log Proof |
 | :---: | :---: |
-| `![WhatsApp Image 2026-04-11 at 10 45 58 AM](https://github.com/user-attachments/assets/3833000c-9f4c-442c-a46a-c6bd18b9c89e)
-` | `<img width="785" height="437" alt="image" src="https://github.com/user-attachments/assets/055d09bf-b9d3-45f1-8359-41262a19cd65" />
-` |
+| `<img width="1005" height="1106" alt="image" src="https://github.com/user-attachments/assets/af04c8a4-692d-4cd5-a148-246294d75b60" />` | `<img width="785" height="437" alt="image" src="https://github.com/user-attachments/assets/7a761ff1-4ac7-4420-aa47-81b0cc367546" />` |
 | *Transformer memory exploding vs. BDH remaining flat.* | *Proving the emergence of a biological scale-free graph.* |
 
 </div>
-
 ---
 
 ## ⚙️ Quickstart: Run Locally
