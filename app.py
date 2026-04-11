@@ -684,9 +684,9 @@ st.markdown("""
 # ══════════════════════════════════════════════════════════════
 tabs = st.tabs([
     "⚡ Live Explorer",
+    "🎮 The Game Zone",
     "🌍 Real-World Impact",
     "🚀 The Scaling Limit",
-    "🎮 The Game Zone",
     "📊 Scientific Proof"
 ])
 
@@ -1007,7 +1007,7 @@ with tabs[0]:
     # ╔══════════════════════════════════════════════════════════════╗
 # ║  TAB 2 · REAL-WORLD IMPACT                                   ║
 # ╚══════════════════════════════════════════════════════════════╝
-with tabs[1]:
+with tabs[2]:
     st.markdown("""
     <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">Real-World Impact · Business Case · 1 Million Legal Documents</div><div class="sdiv-line"></div></div>
     """, unsafe_allow_html=True)
@@ -1146,7 +1146,7 @@ with tabs[1]:
 # ╔══════════════════════════════════════════════════════════════╗
 # ║  TAB 3 · SCALING LIMIT                                       ║
 # ╚══════════════════════════════════════════════════════════════╝
-with tabs[2]:
+with tabs[3]:
     st.markdown("""
     <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">The Scaling Limit · Context Length vs Memory</div><div class="sdiv-line"></div></div>
     """, unsafe_allow_html=True)
@@ -1256,7 +1256,7 @@ with tabs[2]:
 # ╔══════════════════════════════════════════════════════════════╗
 # ║  TAB 4 · GAME ZONE                                           ║
 # ╚══════════════════════════════════════════════════════════════╝
-with tabs[3]:
+with tabs[1]:
     st.markdown("""
     <div class="sdiv"><div class="sdiv-line"></div><div class="sdiv-label">🎮 The Game Zone · Interactive Architecture Toys</div><div class="sdiv-line"></div></div>
     """, unsafe_allow_html=True)
