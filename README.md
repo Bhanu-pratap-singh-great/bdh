@@ -85,5 +85,15 @@ We built this platform to be incredibly lightweight and fast. The visualizations
 
 **1. Clone the repository:**
 ```bash
-git clone [https://github.com/YOUR-USERNAME/bdh-neural-explorer.git](https://github.com/YOUR-USERNAME/bdh-neural-explorer.git)
+git clone (https://github.com/Bhanu-pratap-singh-great/bdh))
 cd bdh-neural-explorer
+. Install dependencies:
+(We recommend using a virtual environment)
+
+Bash
+pip install -r requirements.txt
+3. Launch the visualizer:
+
+Bash
+streamlit run app.py
+The application will automatically open in your default browser at http://localhost:8501.
