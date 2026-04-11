@@ -61,25 +61,35 @@ In the **Scientific Proof** dashboard, we plot the node-degree frequency of BDH 
 
 ## 📸 Interactive Demonstrations
 
+### 🕸️ Live Neural Topology
 <div align="center">
-
-
-| 🕸️ Live Neural Topology | 🧠 The Network Surgeon Sandbox |
-| :---: | :---: |
-| `<img width="1591" height="752" alt="image" src="https://github.com/user-attachments/assets/fb07eca7-b818-4bf8-a734-957805109017" />
-` | `<img width="1581" height="910" alt="image" src="https://github.com/user-attachments/assets/9723e7ce-168a-403f-9b72-e7ba9298a167" />
-` |
-| *Visualizing Hebbian Edge Thickening during inference.* | *Isolating monosemantic concepts from polysemantic noise.* |
-
-| 🚀 The Scaling Limit (OOM Crash) | 📊 Scientific Log-Log Proof |
-| :---: | :---: |
-| `<img width="1005" height="1106" alt="image" src="https://github.com/user-attachments/assets/af04c8a4-692d-4cd5-a148-246294d75b60" />
-
-` | `<img width="785" height="437" alt="image" src="https://github.com/user-attachments/assets/7a761ff1-4ac7-4420-aa47-81b0cc367546" />` |
-| *Transformer memory exploding vs. BDH remaining flat.* | *Proving the emergence of a biological scale-free graph.* |
-
+  <img width="1628" height="768" alt="image" src="https://github.com/user-attachments/assets/ece0f551-a793-4507-b8f7-4f2c9e65fa99" />
+  <p><i>Visualizing Hebbian Edge Thickening during inference.</i></p>
 </div>
+
 ---
+
+### 🧠 The Network Surgeon Sandbox
+<div align="center">
+  <img width="1581" height="910" alt="image" src="https://github.com/user-attachments/assets/6480859c-afc5-49b2-af2a-94a962bf78d7" />
+  <p><i>Isolating monosemantic concepts from polysemantic noise.</i></p>
+</div>
+
+---
+
+### 🚀 The Scaling Limit (OOM Crash)
+<div align="center">
+  <img width="1005" height="1106" alt="image" src="https://github.com/user-attachments/assets/233c6e00-fe7f-401f-a90f-e4a577794c74" />
+  <p><i>Transformer memory exploding vs. BDH remaining flat.</i></p>
+</div>
+
+---
+
+### 📊 Scientific Log-Log Proof
+<div align="center">
+  <img width="785" height="437" alt="image" src="https://github.com/user-attachments/assets/44454bca-b36e-4f93-88b3-f9efb813cfb4" />
+  <p><i>Proving the emergence of a biological scale-free graph.</i></p>
+</div>
 
 ## ⚙️ Quickstart: Run Locally
 
